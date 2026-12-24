@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Swemory — маленькие воспоминания</title>
-  <meta name="description" content="Swemory — соцсеть для маленьких воспоминаний в нарочно плохом качестве. Скачать APK v2.4." />
+  <meta name="description" content="Swemory — соцсеть для маленьких воспоминаний в нарочно плохом качестве. Скачать APK v2.5." />
   <meta property="og:title" content="Swemory — маленькие воспоминания" />
   <meta property="og:description" content="Соцсеть, где всё нарочно в плохом качестве. Фото весит всего 10-20 КБ. Зато тепло." />
   <meta property="og:image" content="assets/icon.png" />
@@ -35,7 +35,7 @@
 
         <ul class="sources">
           <li>
-            <a class="source-card peach" href="downloads/Swemory-2.4.apk" download="Swemory-2.4.apk" id="site-download">
+            <a class="source-card peach" href="downloads/Swemory-2.5.apk" download="Swemory-2.5.apk" id="site-download">
               <span class="source-icon">
                 <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
               </span>
@@ -92,6 +92,16 @@
         </ul>
       </section>
 
+      <!-- Changelog tab -->
+      <section id="changelog" class="tab pop" aria-label="Ченжлог" hidden>
+        <p class="eyebrow">SWEET MEMORY</p>
+        <h1>Ченжлог</h1>
+        <p class="about-lead">Что нового в Swemory. Раздел обновляется из админ-панели.</p>
+        <div class="changelog-list" id="changelog-list" aria-live="polite">
+          <p class="changelog-status" id="changelog-status">Загружаем изменения…</p>
+        </div>
+      </section>
+
       <!-- About tab -->
       <section id="about" class="tab pop" aria-label="О Swemory" hidden>
         <h1>О приложении</h1>
@@ -146,6 +156,10 @@
       <button type="button" class="nav-btn active" data-tab="download">
         <svg class="icon icon-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         Скачать
+      </button>
+      <button type="button" class="nav-btn" data-tab="changelog">
+        <svg class="icon icon-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="15" y2="17"/></svg>
+        Ченжлог
       </button>
       <button type="button" class="nav-btn" data-tab="about">
         <svg class="icon icon-nav" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
