@@ -518,7 +518,14 @@ h1 {
 }
 
 .nav-btn {
-  font-size: 1.02rem;
-  gap: 0.35rem;
-  padding: 0.82rem 0;
+  font-size: 0.95rem;
+  gap: 0.25rem;
+  padding: 0.82rem 0.12rem;
+  white-space: nowrap;
+}
+
+.nav-btn .icon-nav {
+  width: 1.05rem;
+  height: 1.05rem;
+  flex-shrink: 0;
 }
