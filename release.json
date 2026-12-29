@@ -1,9 +1,9 @@
 {
-  "version": "2.7",
-  "sha256": "B06EE85440AB0FED858EDD22ACAAA07E7948A22FF4B52F67F6886D02B27FF115",
-  "sizeBytes": 14529657,
-  "file": "downloads/Swemory-2.7.apk",
+  "version": "2.8",
+  "sha256": "5DB824256A5FD083421F05B6246A34FF24888AC7A36D83FE48509E1B6E379FFB",
+  "sizeBytes": 14480557,
+  "file": "downloads/Swemory-2.8.apk",
   "notes": [
-    "Swemory 2.7"
+    "Swemory 2.8 — офлайн-версия"
   ]
 }
